@@ -103,7 +103,7 @@ afficher_liste_ou_message(Liste, _) :-
 
 % NOTE :
 % afficher_recommandations/1, afficher_sources/1 et texte_lisible/2
-% sont reutilises depuis regles_diagnostic_complet.pl.
+% sont reutilises depuis regles_diagnostic.pl.
 % Ils ne doivent pas etre redefinis dans ce fichier.
 
 afficher_preuve(Probleme) :-
@@ -304,7 +304,7 @@ construire_signes(Reponses, SignesObserves) :-
 % 5. COLLECTE DES CONDITIONS FAVORABLES
 % Ne demander que les conditions liees aux problemes symptomatiques.
 % evidence_symptomatique/2 et conditions_correspondantes/3 sont
-% reutilises depuis regles_diagnostic_complet.pl.
+% reutilises depuis regles_diagnostic.pl.
 % ---------------------------------------------------------------------
 
 collecter_conditions(Culture, SignesObserves, ConditionsObservees) :-
@@ -365,7 +365,7 @@ poser_conditions(
 % 6. RESULTATS DU DIALOGUE INTERACTIF
 %
 % Les scores et les predicats communs sont definis dans le fichier
-% regles_diagnostic_complet.pl.
+% regles_diagnostic.pl.
 % ---------------------------------------------------------------------
 
 resultats_questions(
@@ -451,7 +451,7 @@ afficher_diagnostic_interactif(
 
 % ---------------------------------------------------------------------
 % 8. COMPATIBILITE AVEC L'ANCIEN NOM DE VALIDATION
-% Le controle complet est celui de regles_diagnostic_complet.pl.
+% Le controle complet est celui de regles_diagnostic.pl.
 % ---------------------------------------------------------------------
 
 verifier_base :-

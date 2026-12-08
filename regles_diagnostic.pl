@@ -559,7 +559,7 @@ verifier_base_connaissances :-
 % ---------------------------------------------------------------------
 %
 % Charger :
-% ?- consult('regles_diagnostic_complet.pl').
+% ?- consult('regles_diagnostic.pl').
 %
 % Verifier la base :
 % ?- verifier_base_connaissances.
