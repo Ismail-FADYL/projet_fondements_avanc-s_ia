@@ -1,5 +1,5 @@
 % =====================================================================
-% Fichier : moteur_inference.pl
+% Fichier : moteur_inference_KEMMISSA_Abdelghani_FADYL_Ismail.pl
 % Systeme expert de diagnostic phytosanitaire
 % 4 cultures - 20 problemes
 %
@@ -10,19 +10,19 @@
 %   - Affichage des diagnostics et justifications
 %
 % Dependances :
-%   - regles_diagnostic.pl
-%   - base_connaissances.pl
+%   - regles_diagnostic_KEMMISSA_Abdelghani_FADYL_Ismail.pl
+%   - base_connaissances_KEMMISSA_Abdelghani_FADYL_Ismail.pl
 %
 % Les scores sont heuristiques et ne representent pas des probabilites.
 % =====================================================================
 
 :- use_module(library(lists)).
-:- ensure_loaded('regles_diagnostic.pl').
+:- ensure_loaded('regles_diagnostic_KEMMISSA_Abdelghani_FADYL_Ismail.pl').
 
 % ---------------------------------------------------------------------
 % 1. DIAGNOSTIC CLASSIQUE
 % Les signes et conditions correspondants sont definis dans le fichier
-% regles_diagnostic.pl.
+% regles_diagnostic_KEMMISSA_Abdelghani_FADYL_Ismail.pl.
 % ---------------------------------------------------------------------
 
 probleme_de_la_culture(Probleme, Culture) :-
@@ -103,7 +103,7 @@ afficher_liste_ou_message(Liste, _) :-
 
 % NOTE :
 % afficher_recommandations/1, afficher_sources/1 et texte_lisible/2
-% sont reutilises depuis regles_diagnostic.pl.
+% sont reutilises depuis regles_diagnostic_KEMMISSA_Abdelghani_FADYL_Ismail.pl.
 % Ils ne doivent pas etre redefinis dans ce fichier.
 
 afficher_preuve(Probleme) :-
@@ -160,7 +160,7 @@ afficher_resultats(_, _, _, []) :-
 
 afficher_resultats(Culture, Signes, Conditions, Resultats) :-
     nl,
-    writeln('Diagnostics possibles, classes par niveau de confiance (CF) :'),
+    writeln('Diagnostics possibles, classes par score heuristique decroissant :'),
     forall(
         member(Resultat, Resultats),
         afficher_diagnostic(Culture, Signes, Conditions, Resultat)
@@ -304,7 +304,7 @@ construire_signes(Reponses, SignesObserves) :-
 % 5. COLLECTE DES CONDITIONS FAVORABLES
 % Ne demander que les conditions liees aux problemes symptomatiques.
 % evidence_symptomatique/2 et conditions_correspondantes/3 sont
-% reutilises depuis regles_diagnostic.pl.
+% reutilises depuis regles_diagnostic_KEMMISSA_Abdelghani_FADYL_Ismail.pl.
 % ---------------------------------------------------------------------
 
 collecter_conditions(Culture, SignesObserves, ConditionsObservees) :-
@@ -365,7 +365,7 @@ poser_conditions(
 % 6. RESULTATS DU DIALOGUE INTERACTIF
 %
 % Les scores et les predicats communs sont definis dans le fichier
-% regles_diagnostic.pl.
+% regles_diagnostic_KEMMISSA_Abdelghani_FADYL_Ismail.pl.
 % ---------------------------------------------------------------------
 
 resultats_questions(
@@ -451,7 +451,7 @@ afficher_diagnostic_interactif(
 
 % ---------------------------------------------------------------------
 % 8. COMPATIBILITE AVEC L'ANCIEN NOM DE VALIDATION
-% Le controle complet est celui de regles_diagnostic.pl.
+% Le controle complet est celui de regles_diagnostic_KEMMISSA_Abdelghani_FADYL_Ismail.pl.
 % ---------------------------------------------------------------------
 
 verifier_base :-

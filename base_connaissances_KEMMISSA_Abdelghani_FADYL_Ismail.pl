@@ -1,5 +1,5 @@
 % =====================================================================
-% Fichier : base_connaissances.pl
+% Fichier : base_connaissances_KEMMISSA_Abdelghani_FADYL_Ismail.pl
 % Projet  : Systeme expert de diagnostic phytosanitaire avec Prolog
 % Module  : Fondements avances de l'intelligence artificielle
 % Version : base corrigee pour 4 cultures et 20 problemes
@@ -606,7 +606,7 @@ note_preuve(gale_commune_pomme_de_terre, 'Streptomyces spp. est conserve comme g
 note_preuve(fusariose_pomme_de_terre, 'Fusarium spp. est conserve au niveau du genre car l espece responsable n est pas identifiee dans cette base.').
 
 % ---------------------------------------------------------------------
-% 10. RECOMMANDATIONS PREVENTIVES
+% 12. RECOMMANDATIONS PREVENTIVES
 % ---------------------------------------------------------------------
 
 recommandation_preventive(mineuse_tomate, surveiller_regulierement_feuilles_et_fruits).
@@ -690,7 +690,7 @@ recommandation_preventive(fusariose_pomme_de_terre, laisser_secher_et_cicatriser
 recommandation_preventive(fusariose_pomme_de_terre, nettoyer_le_local_et_stocker_des_tubercules_sains_dans_un_lieu_adapte).
 
 % ---------------------------------------------------------------------
-% 11. RECOMMANDATIONS CORRECTIVES
+% 13. RECOMMANDATIONS CORRECTIVES
 % ---------------------------------------------------------------------
 
 recommandation_corrective(mineuse_tomate, retirer_et_detruire_les_parties_fortement_attaquees).
@@ -774,7 +774,7 @@ recommandation_corrective(fusariose_pomme_de_terre, nettoyer_et_assainir_les_sur
 recommandation_corrective(fusariose_pomme_de_terre, ameliorer_le_sechage_la_ventilation_et_la_gestion_des_blessures).
 
 % ---------------------------------------------------------------------
-% 12. SOURCES DOCUMENTAIRES
+% 14. SOURCES DOCUMENTAIRES
 % ---------------------------------------------------------------------
 
 source_documentaire(onssa_catalogue_2015, onssa_maroc,
@@ -1043,7 +1043,7 @@ source_condition_favorable(gale_commune_pomme_de_terre, sol_neutre_ou_alcalin, u
 source_condition_favorable(fusariose_pomme_de_terre, temperature_de_stockage_elevee_accelerant_la_pourriture_seche, cornell_fusariose_seche_pomme_de_terre).
 
 % ---------------------------------------------------------------------
-% 13. REQUETES DE TEST
+% 15. REQUETES DE TEST
 % ---------------------------------------------------------------------
 % ?- culture(Culture, NomScientifique).
 % ?- categorie_culture(Culture, maraichage).
@@ -1062,7 +1062,7 @@ source_condition_favorable(fusariose_pomme_de_terre, temperature_de_stockage_ele
 % ?- recommandation_corrective(fusariose_pomme_de_terre, Recommandation).
 
 % ---------------------------------------------------------------------
-% 14. CONTEXTE : SAISONS, STADES ET CYCLE DE LA MALADIE
+% 16. CONTEXTE : SAISONS, STADES ET CYCLE DE LA MALADIE
 %
 % IMPORTANT (Solution 2) : les clauses de saisons_favorables/2, puis
 % de stades_favorables/2, puis de cycle_maladie/2 sont regroupees par

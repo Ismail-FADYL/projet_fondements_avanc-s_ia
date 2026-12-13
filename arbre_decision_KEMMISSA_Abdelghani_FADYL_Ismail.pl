@@ -1,5 +1,5 @@
 % =====================================================================
-% Fichier : arbre_decision.pl
+% Fichier : arbre_decision_KEMMISSA_Abdelghani_FADYL_Ismail.pl
 % Projet  : Systeme expert de diagnostic phytosanitaire avec Prolog
 % Role    : arbre de decision culture -> organe -> symptome -> candidats
 %
@@ -17,7 +17,7 @@
 
 :- encoding(utf8).
 :- use_module(library(lists)).
-:- ensure_loaded('moteur_inference.pl').
+:- ensure_loaded('moteur_inference_KEMMISSA_Abdelghani_FADYL_Ismail.pl').
 
 :- discontiguous arbre_organe/3.
 :- discontiguous arbre_symptome/5.

@@ -1,10 +1,10 @@
 % =====================================================================
-% Fichier : regles_diagnostic.pl
+% Fichier : regles_diagnostic_KEMMISSA_Abdelghani_FADYL_Ismail.pl
 % Projet  : Systeme expert de diagnostic phytosanitaire
 % Role    : REGLES LOGIQUES UNIQUEMENT (aucun fait agronomique ici)
 %
-% Dependance : base_connaissances.pl dans le meme dossier.
-% Chargement : consult('regles_diagnostic.pl').
+% Dependance : base_connaissances_KEMMISSA_Abdelghani_FADYL_Ismail.pl dans le meme dossier.
+% Chargement : consult('regles_diagnostic_KEMMISSA_Abdelghani_FADYL_Ismail.pl').
 %
 % Le score produit est heuristique. Il ne represente pas une probabilite
 % et ne remplace pas une confirmation par un specialiste ou un laboratoire.
@@ -12,8 +12,8 @@
 
 :- encoding(utf8).
 :- use_module(library(lists)).
-:- ensure_loaded('base_connaissances.pl').
-:- ensure_loaded('traitements_observations.pl').
+:- ensure_loaded('base_connaissances_KEMMISSA_Abdelghani_FADYL_Ismail.pl').
+:- ensure_loaded('traitements_observations_KEMMISSA_Abdelghani_FADYL_Ismail.pl').
 
 % ---------------------------------------------------------------------
 % 1. REGLES DE CONSULTATION DES CONNAISSANCES

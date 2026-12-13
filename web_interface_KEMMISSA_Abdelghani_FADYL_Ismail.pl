@@ -1,5 +1,6 @@
 :- encoding(utf8).
 
+:- prolog_load_context(directory, Dir), working_directory(_, Dir).
 :- use_module(library(http/thread_httpd)).
 :- use_module(library(http/http_dispatch)).
 :- use_module(library(http/http_parameters)).
@@ -7,8 +8,8 @@
 :- use_module(library(http/http_files)).
 :- use_module(library(lists)).
 
-:- ensure_loaded('moteur_inference.pl').
-:- ensure_loaded('arbre_decision.pl').
+:- ensure_loaded('moteur_inference_KEMMISSA_Abdelghani_FADYL_Ismail.pl').
+:- ensure_loaded('arbre_decision_KEMMISSA_Abdelghani_FADYL_Ismail.pl').
 
 % ---------------------------------------------------------------------
 % ROUTAGE
@@ -20,7 +21,8 @@
 :- http_handler(root(questions),    page_questions, []).
 :- http_handler(root(conditions),   page_conditions, []).
 :- http_handler(root(resultat),     page_resultat,  []).
-:- http_handler('/photos/',         http_reply_from_files('photos', []), [prefix]).
+:- http_handler('/photos/', http_reply_from_files('photos_KEMMISSA_Abdelghani_FADYL_Ismail', []), [prefix]).
+
 
 demarrer_web :- http_server(http_dispatch, [port(8080)]).
 arreter_web :- http_stop_server(8080, []).
@@ -937,7 +939,7 @@ css_cachet_pages([style(Css)]) :-
           ' @bottom-center { content: "Page " counter(page) " / " counter(pages); font-size: 8pt; color: #68776f; } } }'
         ], Css).
 
-% Cachet / signature SmartPhyto en bas du rapport (photos/signature.png ou .jpg).
+% Cachet / signature SmartPhyto en bas du rapport (photos_KEMMISSA_Abdelghani_FADYL_Ismail/signature.png ou .jpg).
 % Affiche pour tous les rapports, meme sans hypothese.
 bloc_signature(_) -->
     { ( trouver_image(signature, U) -> URL = U ; URL = none ),
@@ -1032,10 +1034,10 @@ carte_probleme(Probleme, Score, Rang, Reponses, CondObs, Mode) -->
 % --- LOGIQUE POUR 1 OU 2 IMAGES (JPG ET PNG) ---
 
 trouver_image(Base, URL) :-
-    format(atom(PathJpg), 'photos/~w.jpg', [Base]),
-    format(atom(URLJpg), '/photos/~w.jpg', [Base]),
-    format(atom(PathPng), 'photos/~w.png', [Base]),
-    format(atom(URLPng), '/photos/~w.png', [Base]),
+    format(atom(PathJpg), 'photos_KEMMISSA_Abdelghani_FADYL_Ismail/~w.jpg', [Base]),
+    format(atom(URLJpg),  '/photos/~w.jpg', [Base]),
+    format(atom(PathPng), 'photos_KEMMISSA_Abdelghani_FADYL_Ismail/~w.png', [Base]),
+    format(atom(URLPng),  '/photos/~w.png', [Base]),
     (   exists_file(PathJpg) -> URL = URLJpg
     ;   exists_file(PathPng) -> URL = URLPng
     ;   fail
